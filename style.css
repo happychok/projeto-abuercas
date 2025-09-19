@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 1%;
+    box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #e1e9e3;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: rgb(10, 145, 93);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+#banner img{
+width: 12%;
+height: 1000px;
+}
+ul li a:hover{
+  color: rgb(33, 85, 62); 
+  background-color: rgb(140, 182, 168);   
+}
